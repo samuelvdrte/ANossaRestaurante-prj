@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # A Nossa Restaurante
 
 Aplicação de delivery com frontend em React (Vite) e backend em Python/Flask. O React é compilado para arquivos estáticos e servido pelo próprio Flask; assim, frontend e API ficam no mesmo serviço do Render e usam o mesmo domínio.
@@ -57,3 +58,6 @@ O usuário administrador é criado na primeira inicialização. Se já existir u
 O frontend React possui uma camada central de comunicação em `frontend/src/api.js`. O componente `App.jsx` utiliza essa camada para verificar a API (`GET /api/saude`) e disponibiliza as requisições para os recursos da interface. Os módulos de interação chamam essa camada, que executa as requisições HTTP para o backend Flask no caminho relativo `/api`, incluindo o token Bearer quando necessário. Assim, a interface React consome a API Python sem depender de outro domínio.
 
 A marcação e alguns comportamentos visuais originais foram preservados para evitar alterações desnecessárias no funcionamento do restaurante. A comunicação com o backend, porém, é centralizada pela camada de API inicializada pelo React.
+=======
+# ANossaRestaurante-prj
+>>>>>>> d9e9adb8c23682052fb4338416161a18afa47a08
