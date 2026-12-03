@@ -1,1 +1,0 @@
-Consulte o README.md para instalação, tecnologias, execução local e publicação no Render.
